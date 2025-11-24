@@ -1,0 +1,25 @@
+#include <Servo.h>
+Servo Servo;
+int ir_sensor = 10;
+int servo motor =5;
+int led = 13;
+intbuzz = 4;
+int val;
+void setup()
+{pinMode(ir_sensor, INPUT);
+pinMode(led, OUTPUT);
+pinMode(buzz, OUTPUT);
+Servo. attach(servo_motor);
+
+void loop()
+{val=digitalRead(ir_sensor); if (val == 0)
+{ Servo.write(0);
+digitalwrite(led, HIGH);
+digitalwrite(buzz, HIGH);
+
+if(val == 1)
+{Servo.write(90):
+digitalwrite(led, LOW);
+digitalWrite(buzz, LOW);
+}
+}
